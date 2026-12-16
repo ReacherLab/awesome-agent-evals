@@ -41,5 +41,6 @@
   { "name": "Agentrace", "repo": "royalpinto007/Agentrace", "url": "https://github.com/royalpinto007/Agentrace", "category": "specialized", "desc": "Observability for Claude Code subagents; reads session transcripts and flags results you shouldn't trust." },
   { "name": "AnswerProof", "repo": "royalpinto007/answerproof", "url": "https://github.com/royalpinto007/answerproof", "category": "specialized", "desc": "Verifiable, tamper-evident receipts for RAG answers (Merkle inclusion proofs + Ed25519 signatures)." },
 
-  { "name": "LLM Datasets", "repo": "mlabonne/llm-datasets", "url": "https://github.com/mlabonne/llm-datasets", "category": "dataset", "desc": "A curated list of datasets and tools for post-training and evaluation." }
+  { "name": "LLM Datasets", "repo": "mlabonne/llm-datasets", "url": "https://github.com/mlabonne/llm-datasets", "category": "dataset", "desc": "A curated list of datasets and tools for post-training and evaluation." },
+  { "name": "agent-inspect", "repo": "rajudandigam/agent-inspect", "url": "https://github.com/rajudandigam/agent-inspect", "category": "specialized", "desc": "Checks required and forbidden tools in recorded TypeScript agent runs during CI." }
 ]
