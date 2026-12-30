@@ -34,7 +34,7 @@ Task success rate, tool-call accuracy, faithfulness/groundedness (for RAG), safe
 ---
 
 <!-- LIST:START -->
-**38 tools and benchmarks**, auto-refreshed weekly. Star counts updated **2026-08-10**. Browse the filterable version at **[agent-evals.agentpostmortem.com](https://agent-evals.agentpostmortem.com)**.
+**39 tools and benchmarks**, auto-refreshed weekly. Star counts updated **2026-08-10**. Browse the filterable version at **[agent-evals.agentpostmortem.com](https://agent-evals.agentpostmortem.com)**.
 
 ### At a glance: eval frameworks compared
 
@@ -81,6 +81,7 @@ Task success rate, tool-call accuracy, faithfulness/groundedness (for RAG), safe
 - [Helicone](https://github.com/Helicone/helicone) `★ 6k` — Open-source LLM observability; one line of code to monitor, evaluate, and experiment.
 - [AgentOps](https://github.com/AgentOps-AI/agentops) `★ 5.8k` — Agent monitoring, cost tracking, and benchmarking; integrates with CrewAI, OpenAI Agents SDK, LangChain, AutoGen, and more.
 - [Langtrace](https://github.com/Scale3-Labs/langtrace) `★ 1.2k` — OpenTelemetry-based end-to-end tracing, evals, and metrics for LLM apps and vector DBs.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare observed steps across n8n agent missions and locate changes in reported token counts with a local two-pass fixture.
 
 ### Guardrails & Runtime Checks
 
